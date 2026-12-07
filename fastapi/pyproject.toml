@@ -1,0 +1,21 @@
+[project]
+name = "sparkle-example-fastapi"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi==0.165.2",
+    "python-dotenv==1.2.4",
+    "sparklecomputer>=0.1,<0.2",
+    "uvicorn==0.55.0",
+]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+# Installing this project installs its dependencies only: the code runs from this folder.
+[tool.setuptools]
+py-modules = []
+
+[tool.ruff]
+line-length = 100

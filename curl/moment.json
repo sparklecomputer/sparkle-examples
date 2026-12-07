@@ -1,0 +1,11 @@
+{
+  "name": "pricing_objection",
+  "when": "The customer pushes back on price: says it costs too much or is over budget, or asks for a discount.",
+  "not_when": "Price is only mentioned, asked about or explained, without resistance.",
+  "examples": {
+    "fire": ["That's more than we planned to spend."],
+    "skip": ["How much is the Pro plan?"]
+  },
+  "timing": "act",
+  "min_confidence": 0.6
+}

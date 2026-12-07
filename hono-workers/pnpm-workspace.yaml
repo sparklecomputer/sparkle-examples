@@ -1,0 +1,4 @@
+# pnpm 11 and later refuse to install until these install scripts are allowed. wrangler needs both.
+allowBuilds:
+  esbuild: true
+  workerd: true

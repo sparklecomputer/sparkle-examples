@@ -1,0 +1,62 @@
+[
+  {
+    "id": "t1",
+    "final": true,
+    "speaker": "ines",
+    "name": "Ines",
+    "channel": "mic",
+    "start": 0.5,
+    "end": 4,
+    "text": "The Team plan is thirty dollars a seat, billed yearly."
+  },
+  {
+    "id": "t2",
+    "final": true,
+    "speaker": "marco",
+    "name": "Marco",
+    "channel": "remote",
+    "start": 4.5,
+    "end": 8,
+    "text": "I think we have around sixty people on it, but I'm not sure."
+  },
+  {
+    "id": "t3",
+    "final": true,
+    "speaker": "ines",
+    "name": "Ines",
+    "channel": "mic",
+    "start": 14,
+    "end": 16,
+    "text": "Sixty seats comes to eighteen hundred a month."
+  },
+  {
+    "id": "t4",
+    "final": true,
+    "speaker": "marco",
+    "name": "Marco",
+    "channel": "remote",
+    "start": 16.5,
+    "end": 20,
+    "text": "That's well over our budget for this year."
+  },
+  {
+    "id": "t5",
+    "final": true,
+    "speaker": "ines",
+    "name": "Ines",
+    "channel": "mic",
+    "start": 32,
+    "end": 35,
+    "text": "I'll send you a quote for forty seats tomorrow morning."
+  },
+  {
+    "id": "t6",
+    "final": true,
+    "speaker": "marco",
+    "name": "Marco",
+    "channel": "remote",
+    "start": 50,
+    "end": 53,
+    "text": "Good. Let's start with forty seats, then."
+  }
+]

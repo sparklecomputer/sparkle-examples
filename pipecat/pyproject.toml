@@ -1,0 +1,20 @@
+[project]
+name = "sparkle-example-pipecat"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "pipecat-ai[deepgram,openai,runner,webrtc]==1.18.0",
+    "python-dotenv==1.2.4",
+    "sparklecomputer>=0.1,<0.2",
+]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+# Installing this project installs its dependencies only: the code runs from this folder.
+[tool.setuptools]
+py-modules = []
+
+[tool.ruff]
+line-length = 100
