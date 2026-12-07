@@ -5,7 +5,7 @@ requires-python = ">=3.11"
 dependencies = [
     "pipecat-ai[deepgram,openai,runner,webrtc]==1.18.0",
     "python-dotenv==1.2.4",
-    "sparklecomputer>=0.1,<0.2",
+    "sparklecomputer>=0.2,<0.3",
 ]
 
 [build-system]
