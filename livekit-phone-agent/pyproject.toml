@@ -1,0 +1,23 @@
+[project]
+name = "sparkle-example-livekit-phone-agent"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "livekit-agents==1.9.1",
+    "python-dotenv==1.2.4",
+    "sparklecomputer>=0.2,<0.3",
+]
+
+[project.optional-dependencies]
+test = ["pytest==9.2.0"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+# Installing this project installs its dependencies only: the code runs from this folder.
+[tool.setuptools]
+py-modules = []
+
+[tool.ruff]
+line-length = 100

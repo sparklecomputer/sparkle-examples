@@ -5,26 +5,27 @@ something happens in the conversation, such as a decision, a request or a knowle
 
 Each folder stands alone. Pick one and follow its README.
 
-| Folder                          | Stack                       | Calls Sparkle with     |
-| ------------------------------- | --------------------------- | ---------------------- |
-| [`nextjs`](nextjs/)             | Next.js App Router          | `@sparklecomputer/sdk` |
-| [`hono-workers`](hono-workers/) | Hono on Cloudflare Workers  | `@sparklecomputer/sdk` |
-| [`fastapi`](fastapi/)           | Python, FastAPI             | `sparklecomputer`      |
-| [`pipecat`](pipecat/)           | Python, Pipecat voice agent | `sparklecomputer`      |
-| [`livekit`](livekit/)           | Python, LiveKit voice agent | `sparklecomputer`      |
-| [`go`](go/)                     | Go, net/http                | `sparkle-go`           |
-| [`curl`](curl/)                 | Shell, curl and jq          | HTTP                   |
+| Folder                                        | Stack                                           | Calls Sparkle with     |
+| --------------------------------------------- | ----------------------------------------------- | ---------------------- |
+| [`nextjs`](nextjs/)                           | Next.js App Router                              | `@sparklecomputer/sdk` |
+| [`hono-workers`](hono-workers/)               | Hono on Cloudflare Workers                      | `@sparklecomputer/sdk` |
+| [`fastapi`](fastapi/)                         | Python, FastAPI                                 | `sparklecomputer`      |
+| [`pipecat`](pipecat/)                         | Python, Pipecat voice agent                     | `sparklecomputer`      |
+| [`livekit`](livekit/)                         | Python, LiveKit voice agent                     | `sparklecomputer`      |
+| [`livekit-phone-agent`](livekit-phone-agent/) | Python, LiveKit agent that transfers phone calls | `sparklecomputer`      |
+| [`go`](go/)                                   | Go, net/http                                    | `sparkle-go`           |
+| [`curl`](curl/)                               | Shell, curl and jq                              | HTTP                   |
 
 ## What each one shows
 
-|                          | nextjs | hono-workers | fastapi | pipecat | livekit | go  | curl |
-| ------------------------ | ------ | ------------ | ------- | ------- | ------- | --- | ---- |
-| Send turns               | yes    | yes          | yes     | yes     | yes     | yes | yes  |
-| Stream moments           | yes    | yes          | yes     | yes     | yes     | yes | yes  |
-| Verify webhooks          | yes    | yes          | yes     |         |         | yes |      |
-| Custom moments           | yes    |              |         |         |         |     | yes  |
-| Microphone capture       | yes    |              |         |         |         |     |      |
-| React to a moment live   |        |              |         | yes     | yes     |     |      |
+|                        | nextjs | hono-workers | fastapi | pipecat | livekit | livekit-phone-agent | go  | curl |
+| ---------------------- | ------ | ------------ | ------- | ------- | ------- | ------------------- | --- | ---- |
+| Send turns             | yes    | yes          | yes     | yes     | yes     | yes                 | yes | yes  |
+| Stream moments         | yes    | yes          | yes     | yes     | yes     | yes                 | yes | yes  |
+| Verify webhooks        | yes    | yes          | yes     |         |         |                     | yes |      |
+| Custom moments         | yes    |              |         |         |         | yes                 |     | yes  |
+| Microphone capture     | yes    |              |         |         |         |                     |     |      |
+| React to a moment live |        |              |         | yes     | yes     | yes                 |     |      |
 
 ## Before you start
 
